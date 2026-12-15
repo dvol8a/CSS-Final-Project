@@ -2,7 +2,7 @@ body{
   font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
   font-size: 140%;
   color: #EBEBEB;
-  background-color: #000000;
+  background-color: #16161D;
 }
 
 .offpage{
@@ -30,7 +30,7 @@ header{
 }
 
 header p:nth-child(odd){
-  background-color: #E2728E;
+  background-color: #B93858;
 }
 
 nav{
